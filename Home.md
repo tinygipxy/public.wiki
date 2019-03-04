@@ -1,3 +1,3 @@
 Welcome to the public wiki!
 
-[[Reway architect]]
+[[Reway architecture]]
